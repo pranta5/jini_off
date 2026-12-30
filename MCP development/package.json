@@ -1,0 +1,14 @@
+{
+  "name": "mcp-development",
+  "version": "1.0.0",
+  "description": "DedicatedVA MCP landing page in HTML, CSS, and vanilla JavaScript",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "node server.cjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
